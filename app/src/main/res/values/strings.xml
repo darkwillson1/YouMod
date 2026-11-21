@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">YouMod</string>
+    <string name="nav_youtube_mod">Inicio</string>
+    <string name="nav_subscriptions">Suscrip.</string>
+    <string name="nav_mods">Mis Mods</string>
+    <string name="nav_home">Streams</string>
+    <string name="nav_explore">Explorar</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_offline">Offline</string>
+    <string name="offline_mode_label">Modo Offline</string>
+    <string name="offline_banner_disconnected">Sin conexión a internet — reproduciendo videos descargados</string>
+    <string name="offline_banner_simulated">Modo Offline activo — solo archivos en caché local</string>
+    <string name="action_download">Descargar</string>
+    <string name="action_downloaded">Descargado</string>
+    <string name="action_downloading">Descargando</string>
+    <string name="action_pause">Pausar</string>
+    <string name="action_resume">Reanudar</string>
+    <string name="action_remove">Eliminar</string>
+    <string name="action_watch_later">Guardar</string>
+    <string name="action_saved">Guardado</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_subscribe">Suscribirse</string>
+    <string name="action_subscribed">Suscrito</string>
+    <string name="empty_offline_title">Tu Bóveda Offline está vacía</string>
+    <string name="empty_offline_subtitle">Descarga cualquier stream MP4/HLS para verlo sin conexión en vuelos o zonas sin señal.</string>
+    <string name="empty_search_title">Sin resultados</string>
+    <string name="empty_search_subtitle">Prueba con otra palabra clave o limpia el filtro activo.</string>
+    <string name="cd_back">Atrás</string>
+    <string name="cd_play_pause">Reproducir o pausar</string>
+    <string name="cd_fullscreen">Pantalla completa</string>
+    <string name="cd_seek_back">Retroceder 10 segundos</string>
+    <string name="cd_seek_forward">Avanzar 10 segundos</string>
+    <string name="cd_close_miniplayer">Cerrar reproductor</string>
+</resources>

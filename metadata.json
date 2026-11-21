@@ -1,0 +1,6 @@
+{
+  "name": "YouMod",
+  "description": "YouMod — Fused video streaming mod with live customization, SponsorBlock, custom backgrounds, and offline vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
